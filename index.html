@@ -124,6 +124,9 @@ td.c{color:#fff}
 .callbox summary b{font-size:clamp(34px,9vw,56px);font-weight:900;line-height:1}
 .callbox summary::after{content:"▾";font-size:18px}
 .callbox[open] summary::after{content:"▴"}
+.cb{display:flex;flex-direction:column;align-items:center;gap:6px;padding:30px 20px 18px;text-align:center}
+.cb small{font-size:14px;font-weight:600}
+.cb b{font-size:clamp(34px,9vw,56px);font-weight:900;line-height:1}
 .act{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:0 16px 22px}
 .act a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:999px;background:#fff;color:#000;font-weight:800;font-size:15px;transition:transform .15s}
 .act a:hover{transform:translateY(-2px)}
@@ -216,8 +219,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
  <div class="wrap">
   <div class="h"><h2>Programează-te</h2><p>Pentru programare, apasă pe un număr: poți suna sau scrie pe WhatsApp ori Viber.</p></div>
   <div class="calls">
-   <details class="callbox"><summary><small>Apasă pentru a suna sau a scrie</small><b>069 810 666</b></summary><div class="act"><a href="tel:069810666">Sună</a><a href="https://wa.me/37369810666" target="_blank" rel="noopener">WhatsApp</a><a href="viber://chat?number=%2B37369810666">Viber</a></div></details>
-   <details class="callbox"><summary><small>Apasă pentru a suna sau a scrie</small><b>060 573 333</b></summary><div class="act"><a href="tel:060573333">Sună</a><a href="https://wa.me/37360573333" target="_blank" rel="noopener">WhatsApp</a><a href="viber://chat?number=%2B37360573333">Viber</a></div></details>
+   <div class="callbox"><div class="cb"><small>Sună sau scrie</small><b>069 810 666</b></div><div class="act"><a href="tel:069810666">Sună</a><a href="https://wa.me/37369810666" target="_blank" rel="noopener">WhatsApp</a><a href="viber://chat?number=%2B37369810666">Viber</a></div></div>
+   <div class="callbox"><div class="cb"><small>Sună sau scrie</small><b>060 573 333</b></div><div class="act"><a href="tel:060573333">Sună</a><a href="https://wa.me/37360573333" target="_blank" rel="noopener">WhatsApp</a><a href="viber://chat?number=%2B37360573333">Viber</a></div></div>
   </div>
  </div>
 </section>
