@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<title>WasherCar – Spălătorie auto și service, Lăpușna</title>
+<meta name="claude:search" content="Site de prezentare pentru WasherCar, spălătorie auto și service auto din Lăpușna, raionul Hîncești. Include servicii, liste de prețuri pentru spălare și vulcanizare, programare prin telefon, secțiuni care se deschid la atingere și o hartă cu buton de navigare. Design negru, alb și roșu, cu aspect de showroom auto.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800;900&display=swap">
+<style>
+:root{--bg:#000;--panel:#101010;--line:#2a2a2a;--tx:#fff;--mut:#a9a9a9;--red:#e10600;--red2:#ff2a1f;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 "Nunito",ui-rounded,"Segoe UI",Roboto,Arial,sans-serif}
+h1,h2,h3{font-family:"Nunito",ui-rounded,"Segoe UI",Arial,sans-serif;font-weight:800;letter-spacing:.01em;line-height:1.05;margin:0}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(0,0,0,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#000;z-index:30}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;font-family:"Nunito",ui-rounded,"Segoe UI",Arial,sans-serif;font-weight:800;font-size:26px}
+.brand img{width:46px;height:46px;border-radius:50%}
+.brand b{color:var(--red)}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+nav a{color:#ddd;font-weight:600}
+nav a:hover{color:var(--red2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:700;border:2px solid var(--red);background:var(--red);color:#fff;cursor:pointer;font:inherit;font-weight:700;transition:background .2s,border-color .2s}
+.btn:hover{background:var(--red2);border-color:var(--red2)}
+.btn.ghost{background:transparent;border-color:#fff}
+.btn.ghost:hover{background:#fff;color:#000}
+.burger{display:none;background:none;border:1px solid var(--line);color:#fff;width:44px;height:44px;border-radius:14px;font-size:22px;cursor:pointer}
+.hero{position:relative;overflow:hidden;padding:72px 0 88px;background:radial-gradient(900px 420px at 85% 10%,rgba(225,6,0,.28),transparent 70%),#000}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:linear-gradient(90deg,var(--red) 0 38%,#fff 38% 40%,#222 40%)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(38px,8vw,88px);text-transform:uppercase}
+.hero h1 span{display:block;color:var(--red)}
+.hero p{color:#d5d5d5;max-width:46ch;font-size:18px;margin:22px 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.logo-big{position:relative;justify-self:center;width:min(360px,80vw)}
+.logo-big img{width:100%;border-radius:50%;border:1px solid var(--line);box-shadow:0 0 90px rgba(225,6,0,.35);animation:rise 1.1s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(24px) scale(.96)}to{opacity:1;transform:none}}
+section{padding:84px 0}
+.h{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:34px}
+.h h2{font-size:clamp(32px,5vw,52px);text-transform:uppercase}
+.h p{color:var(--mut);max-width:44ch;margin:0}
+.tabs{display:flex;gap:0;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.tabs button{background:transparent;color:#ddd;border:0;padding:12px 22px;font:inherit;font-weight:700;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--red);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);padding:24px;border-radius:24px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:#fff;transform:translateY(-3px)}
+.card h3{font-size:24px;margin-bottom:8px;text-transform:uppercase}
+.card p{margin:0;color:var(--mut)}
+.card .ic{font-size:26px;display:block;margin-bottom:10px}
+.band{background:#fff;color:#000}
+.band .grid{grid-template-columns:repeat(4,1fr)}
+.band h3{font-size:26px;text-transform:uppercase;color:#000}
+.band p{margin:6px 0 0;color:#333}
+.band .it{background:#f1f1f1;border-radius:24px;padding:22px 22px 24px}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.book form{display:grid;gap:14px}
+label{display:grid;gap:6px;font-weight:600}
+input,select,textarea{background:#0b0b0b;color:#fff;border:1px solid #3a3a3a;border-radius:14px;padding:13px;font:inherit}
+input:focus,select:focus,textarea:focus{border-color:var(--red);outline:none}
+.note{color:var(--mut);font-size:14px;margin:0}
+.big-phone{font-family:"Nunito",ui-rounded,"Segoe UI",Arial,sans-serif;font-size:clamp(40px,7vw,64px);font-weight:800;color:var(--red);display:block;margin:10px 0 14px}
+.map{display:grid;grid-template-columns:1.2fr .8fr;gap:0;border:1px solid var(--line);border-radius:28px;overflow:hidden;background:var(--panel)}
+.mapview{position:relative;min-height:360px;background:#0c0c0c}
+.mapview svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{animation:drop .9s cubic-bezier(.3,1.6,.5,1) .3s both}
+@keyframes drop{from{transform:translateY(-60px);opacity:0}to{transform:none;opacity:1}}
+.mapinfo{padding:30px;display:flex;flex-direction:column;gap:14px;justify-content:center}
+.mapinfo h3{font-size:30px;text-transform:uppercase}
+.mapinfo .btn{width:100%}
+.pg{display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:start}
+.pg h3{font-size:26px;text-transform:uppercase;margin-bottom:12px}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:22px;background:var(--panel)}
+table{width:100%;border-collapse:collapse;min-width:360px}
+th,td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line)}
+th{font-size:14px;color:var(--mut);font-weight:600}
+tr:last-child td{border-bottom:0}
+td.p{font-weight:800;white-space:nowrap}
+td.c,th.c{background:rgba(225,6,0,.14)}
+td.c{color:#fff}
+.ph{display:flex;flex-wrap:wrap;gap:6px 22px}
+.pl{list-style:none;margin:14px 0 0;padding:0}
+.pl li{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-top:1px solid var(--line)}
+.pl b{white-space:nowrap;color:#fff}
+.card.wide{grid-column:1/-1}
+.card.wide .pl{display:grid;grid-template-columns:repeat(3,1fr);gap:0 28px}
+.card .note{margin-top:12px}
+.grid{align-items:start}
+.card summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;min-height:44px}
+.card summary::-webkit-details-marker{display:none}
+.card summary .ic{font-size:26px;margin:0}
+.card summary h3{margin:0;flex:1;font-size:22px}
+.card summary::after{content:"+";font-size:30px;font-weight:700;color:var(--red);line-height:1}
+.card[open] summary::after{content:"–"}
+.card[open]{border-color:#fff}
+.card .bd{padding-top:14px}
+.card .bd>p:first-child{margin:0}
+.calls{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.call{display:flex;flex-direction:column;align-items:center;gap:6px;padding:32px 20px;background:var(--red);border-radius:24px;transition:background .2s}
+.call:hover{background:var(--red2)}
+.call small{font-size:15px;font-weight:600}
+.call b{font-family:"Nunito",ui-rounded,"Segoe UI",Arial,sans-serif;font-size:clamp(34px,9vw,56px);font-weight:800;line-height:1}
+.hero{border-radius:0 0 44px 44px}
+.logo-big img{border-radius:50%}
+.mapinfo .btn{border-radius:999px}
+.pol{grid-column:1/-1;padding:4px 4px}
+.pol summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;min-height:44px;font-weight:900;font-size:20px;text-transform:uppercase}
+.pol summary::-webkit-details-marker{display:none}
+.pol .ln{display:block;width:160px;max-width:38%;height:1px;background:var(--red)}
+.pol summary::after{content:"+";font-size:26px;color:var(--red);font-weight:700;line-height:1}
+.pol[open] summary::after{content:"–"}
+.po{list-style:none;margin:8px 0 6px;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.po li{padding:10px 18px;border:1px solid var(--line);border-radius:999px;background:var(--panel)}
+.calls{align-items:start}
+.callbox{background:var(--red);border-radius:24px;overflow:hidden}
+.callbox summary{list-style:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;padding:30px 20px;text-align:center}
+.callbox summary::-webkit-details-marker{display:none}
+.callbox summary small{font-size:14px;font-weight:600}
+.callbox summary b{font-size:clamp(34px,9vw,56px);font-weight:900;line-height:1}
+.callbox summary::after{content:"▾";font-size:18px}
+.callbox[open] summary::after{content:"▴"}
+.act{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:0 16px 22px}
+.act a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:999px;background:#fff;color:#000;font-weight:800;font-size:15px;transition:transform .15s}
+.act a:hover{transform:translateY(-2px)}
+.soc{display:flex;justify-content:center;margin-top:22px}
+.credit{margin:22px 0 0;text-align:center;font-size:13px;color:var(--mut)}
+footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--mut)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:25;display:none}
+@media (max-width:860px){
+ .burger{display:block}
+ nav{position:absolute;left:0;right:0;top:76px;background:#000;border-bottom:1px solid var(--line);display:none}
+ nav.open{display:block}
+ nav ul{flex-direction:column;gap:0;padding:8px 20px 16px}
+ nav a{display:block;padding:12px 0;border-bottom:1px solid var(--line)}
+ .hdcall{display:none}
+ .hero .wrap,.book,.map,.pg,.calls{grid-template-columns:1fr}
+ .grid,.band .grid,.card.wide .pl{grid-template-columns:1fr}
+ .logo-big{order:-1;width:200px}
+ section{padding:60px 0}
+ .tabs{width:100%}
+ .tabs button{flex:1}
+ .mapview{min-height:240px}
+ .mapinfo{padding:22px}
+ footer{padding-bottom:92px}
+ .hero{padding:40px 0 60px}
+ .fab{display:inline-flex}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#acasa" aria-label="WasherCar – acasă"><img src="data:image/webp;base64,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" alt="Logo WasherCar"><span>Washer<b>Car</b></span></a>
+  <nav id="menu" aria-label="Meniu principal">
+   <ul>
+    <li><a href="#servicii">Servicii</a></li>
+    <li><a href="#de-ce">De ce noi</a></li>
+    <li><a href="#programare">Programare</a></li>
+    <li><a href="#harta">Hartă</a></li>
+   </ul>
+  </nav>
+  <a class="btn hdcall" href="tel:069810666">Sună: 069 810 666</a>
+  <button class="burger" id="burger" aria-label="Deschide meniul" aria-expanded="false" aria-controls="menu">☰</button>
+ </div>
+</header>
+
+<main>
+<div class="hero" id="acasa">
+ <div class="wrap">
+  <div>
+   <h1>Mașina ta,<span>ca nouă.</span></h1>
+   <p>Spălătorie auto și service într-un singur loc, în Lăpușna. Curățenie atentă, lucrări făcute corect și o programare la un telefon distanță.</p>
+   <div class="cta">
+    <a class="btn" href="#servicii">Servicii și prețuri</a>
+    <a class="btn ghost" href="#programare">Programează-te</a>
+    <a class="btn ghost" href="https://www.tiktok.com/@stan.001?_r=1&amp;_t=ZN-9CNjDavOit4" target="_blank" rel="noopener">TikTok</a>
+   </div>
+  </div>
+  <div class="logo-big"><img src="data:image/webp;base64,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" alt="Logo WasherCar"></div>
+ </div>
+</div>
+
+<section id="servicii">
+ <div class="wrap">
+  <div class="h">
+   <h2>Servicii și prețuri</h2>
+   <div class="tabs" role="tablist" aria-label="Tip serviciu">
+    <button role="tab" aria-selected="true" data-t="wash">Spălătorie</button>
+    <button role="tab" aria-selected="false" data-t="serv">Service</button>
+   </div>
+  </div>
+  <div class="grid" id="list"></div>
+ </div>
+</section>
+
+<section class="band" id="de-ce">
+ <div class="wrap">
+  <div class="h"><h2 style="color:#000">De ce WasherCar</h2></div>
+  <div class="grid">
+   <div class="it"><h3>Atenție la detalii</h3><p>Fiecare mașină este tratată ca și cum ar fi a noastră.</p></div>
+   <div class="it"><h3>Totul într-un loc</h3><p>Speli și repari mașina la aceeași adresă, fără drumuri în plus.</p></div>
+   <div class="it"><h3>Prețuri la vedere</h3><p>Lista de prețuri este pe site, fără surprize la plată.</p></div>
+   <div class="it"><h3>Ușor de găsit</h3><p>În satul Lăpușna, pe strada Hîncești 39. Navigația pornește dintr-o atingere.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="programare">
+ <div class="wrap">
+  <div class="h"><h2>Programează-te</h2><p>Pentru programare, apasă pe un număr: poți suna sau scrie pe WhatsApp ori Viber.</p></div>
+  <div class="calls">
+   <details class="callbox"><summary><small>Apasă pentru a suna sau a scrie</small><b>069 810 666</b></summary><div class="act"><a href="tel:069810666">Sună</a><a href="https://wa.me/37369810666" target="_blank" rel="noopener">WhatsApp</a><a href="viber://chat?number=%2B37369810666">Viber</a></div></details>
+   <details class="callbox"><summary><small>Apasă pentru a suna sau a scrie</small><b>060 573 333</b></summary><div class="act"><a href="tel:060573333">Sună</a><a href="https://wa.me/37360573333" target="_blank" rel="noopener">WhatsApp</a><a href="viber://chat?number=%2B37360573333">Viber</a></div></details>
+  </div>
+ </div>
+</section>
+
+<section id="harta" style="padding-top:0">
+ <div class="wrap">
+  <div class="h"><h2>Unde ne găsești</h2><p>Atinge butonul și navigația pornește singură spre noi.</p></div>
+  <div class="map">
+   <div class="mapview" aria-hidden="true">
+    <svg viewBox="0 0 600 360" preserveAspectRatio="xMidYMid slice">
+     <rect width="600" height="360" fill="#0c0c0c"/>
+     <g stroke="#1d1d1d" stroke-width="1"><path d="M0 60H600M0 140H600M0 220H600M0 300H600M80 0V360M200 0V360M320 0V360M440 0V360M560 0V360"/></g>
+     <path d="M-10 250C120 230 200 190 300 185S480 120 620 100" stroke="#3a3a3a" stroke-width="16" fill="none"/>
+     <path d="M-10 250C120 230 200 190 300 185S480 120 620 100" stroke="#fff" stroke-width="2" stroke-dasharray="14 12" fill="none" opacity=".5"/>
+     <path d="M300 185C310 260 330 320 350 380" stroke="#2a2a2a" stroke-width="10" fill="none"/>
+     <circle cx="300" cy="185" r="46" fill="#e10600" opacity=".15"><animate attributeName="r" values="30;62;30" dur="2.6s" repeatCount="indefinite"/></circle>
+     <g class="pin"><path d="M300 190C282 164 276 152 276 140a24 24 0 1 1 48 0c0 12-6 24-24 50z" fill="#e10600"/><circle cx="300" cy="140" r="9" fill="#fff"/></g>
+    </svg>
+   </div>
+   <div class="mapinfo">
+    <h3>WasherCar</h3>
+    <p style="margin:0">str. Hîncești 39,<br>Lăpușna, Moldova</p>
+    <a class="btn" id="gmaps" target="_blank" rel="noopener" href="#">Pornește navigația (Google Maps)</a>
+    <a class="btn ghost" id="waze" target="_blank" rel="noopener" href="#">Deschide în Waze</a>
+    <a class="btn ghost" id="amaps" target="_blank" rel="noopener" href="#">Deschide în Apple Maps</a>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <span>© 2026 WasherCar · satul Lăpușna, raionul Hîncești</span>
+  <span class="ph"><a href="tel:069810666" style="color:#fff;font-weight:700">069 810 666</a><a href="tel:060573333" style="color:#fff;font-weight:700">060 573 333</a></span>
+ </div>
+ <p class="credit">Created by Panainte Andrei</p>
+</footer>
+<a class="btn fab" href="tel:069810666">📞 Sună</a>
+
+<script>
+var W=[["Mașină mică",130,150,230],["Mașină medie",150,150,250],["Mașină mare",180,180,300],["Mașină XL",190,200,350],["Utilitară",220,250,450]];
+function wl(i){return W.map(function(x){return [x[0],x[i]]})}
+var V=[["R12 – R14",110],["R15",120],["R16",130],["R17",140],["R18",150],["R19",160],["R20",170],["R21",190],["R22 – R24",200]];
+var D={
+ wash:[
+  {i:"🚿",t:"Spălare exterioară",d:"Caroserie, jante și geamuri curățate temeinic.",p:wl(1)},
+  {i:"🛋️",t:"Spălare interioară",d:"Bord, scaune, mochete și praguri curățate pe dinăuntru.",p:wl(2)},
+  {i:"🧽",t:"Spălare completă",d:"Exterior și interior, într-o singură programare.",p:wl(3)},
+  {i:"✨",t:"Polish",d:"Polișare pentru caroserie și faruri.",p:[["Polișarea caroseriei","– lei"],["Polișarea farurilor","– lei"]]},
+  {i:"🧴",t:"Curățare chimică interior",d:"Curățare chimică a interiorului: scaune, mochete și plafon."}
+ ],
+ serv:[
+  {i:"🛞",t:"Vulcanizare",d:"Alege diametrul roții și vezi prețul complex.",p:V,w:1,n:"Complex include curățarea discurilor de frână și a jantelor."},
+  {i:"🩺",t:"Diagnosticare",d:"Găsim cauza problemei înainte să schimbăm piese.",p:[["Preț","250 lei"]]},
+  {i:"🛢️",t:"Ulei și filtre",d:"Schimb de ulei, filtre de ulei, aer și habitaclu.",p:[["Preț","de la 400 lei"]]},
+  {i:"🛑",t:"Frâne",d:"Verificare și înlocuire plăcuțe și discuri.",p:[["Preț","de la 250 lei"]]},
+  {i:"🚙",t:"Suspensie",d:"Verificarea și repararea suspensiei.",p:[["Preț","de la 300 lei"]]},
+  {i:"🔋",t:"Electrică și baterie",d:"Testare baterie, alternator și instalație.",p:[["Preț","de la 150 lei"]]}
+ ]
+};
+var list=document.getElementById('list');
+function show(k){list.innerHTML=D[k].map(function(x){
+ var c=x.list?'<ul class="po">'+x.list.map(function(s){return '<li>'+s+'</li>'}).join('')+'</ul>':'';
+ var p=x.p?'<ul class="pl">'+x.p.map(function(r){return '<li><span>'+r[0]+'</span><b>'+(typeof r[1]==='number'?r[1]+' lei':r[1])+'</b></li>'}).join('')+'</ul>':'';
+ var n=x.n?'<p class="note">'+x.n+'</p>':'';
+ return '<details class="card'+(x.w?' wide':'')+'"><summary><span class="ic">'+x.i+'</span><h3>'+x.t+'</h3></summary><div class="bd"><p>'+x.d+'</p>'+p+c+n+'</div></details>'}).join('');}
+show('wash');
+document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.tabs button').forEach(function(o){o.setAttribute('aria-selected',o===b)});show(b.dataset.t)})});
+var bg=document.getElementById('burger'),m=document.getElementById('menu');
+bg.addEventListener('click',function(){var o=m.classList.toggle('open');bg.setAttribute('aria-expanded',o)});
+m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.remove('open');bg.setAttribute('aria-expanded','false')}});
+var ll='46.87810,28.39372';
+document.getElementById('gmaps').href='https://www.google.com/maps/dir/?api=1&destination='+ll+'&travelmode=driving';
+document.getElementById('waze').href='https://waze.com/ul?ll='+ll+'&navigate=yes';
+document.getElementById('amaps').href='https://maps.apple.com/?daddr='+ll+'&dirflg=d';
+
+</script>
+</body>
+</html>
